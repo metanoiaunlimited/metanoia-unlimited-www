@@ -1,0 +1,263 @@
+/* METANOIA UNLIMITED - COSMIC THEME */
+/* Milky Way Galaxy meets Kabbalistic Tree of Life */
+
+:root {
+  --mu-blue: #0d47a1;
+  --mu-gold: #ffd700;
+  --mu-purple: #8b5cf6;
+  --mu-cyan: #00bcd4;
+  --mu-dark: #0a0e27;
+  --mu-darker: #1a0033;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* COSMIC BACKGROUND - MILKY WAY GRADIENT */
+body {
+  background: linear-gradient(135deg, #0a0e27 0%, #1a0033 25%, #0d1b3d 50%, #1a0033 75%, #0a0e27 100%) !important;
+  background-attachment: fixed !important;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* TWINKLING STARS EFFECT */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, white, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 60px 70px, white, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50px 50px, white, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 130px 80px, white, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 90px 10px, white, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 150px 120px, white, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 180px 40px, white, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  animation: twinkle 5s infinite;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 0.4; }
+}
+
+/* HEBREW BACKGROUND TEXT */
+body::after {
+  content: 'שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד שית הלב כד';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-size: 24px;
+  color: rgba(139, 92, 246, 0.08);
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  line-height: 2;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MAIN CONTENT WRAPPER */
+main, section, .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* HERO SECTION */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(10, 14, 39, 0.3);
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero-title {
+  font-size: 56px;
+  color: #ffd700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+  animation: glow 3s ease-in-out infinite;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  color: #00bcd4;
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgba(0, 188, 212, 0.6);
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.8); }
+  50% { text-shadow: 0 0 40px rgba(255, 215, 0, 1); }
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 15px 40px;
+  margin: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  border: 2px solid #ffd700;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #00bcd4, #8b5cf6);
+  color: white;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 30px rgba(0, 188, 212, 0.6);
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background: rgba(255, 215, 0, 0.1);
+  color: #ffd700;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 215, 0, 0.2);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+  transform: scale(1.05);
+}
+
+/* FEATURES SECTION */
+.features-section {
+  padding: 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.features-section h2 {
+  font-size: 48px;
+  color: #ffd700;
+  text-align: center;
+  margin-bottom: 60px;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  background: rgba(0, 188, 212, 0.05);
+  border: 2px solid rgba(0, 188, 212, 0.3);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.feature-card:hover {
+  border-color: #ffd700;
+  box-shadow: 0 0 30px rgba(0, 188, 212, 0.4);
+  transform: translateY(-10px);
+}
+
+.feature-card h3 {
+  font-size: 28px;
+  color: #00bcd4;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* FOOTER */
+.cosmic-footer {
+  background: rgba(10, 14, 39, 0.8);
+  border-top: 2px solid #ffd700;
+  padding: 40px;
+  text-align: center;
+  color: #ffffff;
+  margin-top: 80px;
+}
+
+.cosmic-footer p {
+  margin: 10px 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+  }
+  
+  .hero-subtitle {
+    font-size: 18px;
+  }
+  
+  .features-section {
+    padding: 40px 20px;
+  }
+  
+  .features-section h2 {
+    font-size: 32px;
+  }
+  
+  .btn {
+    padding: 12px 30px;
+    font-size: 16px;
+  }
+}
+
+/* SCROLLBAR STYLING */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 14, 39, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffd700;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00bcd4;
+}

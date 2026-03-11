@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Portal - Metanoia Unlimited</title>
+    <link rel="stylesheet" href="../css/cosmic-theme.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <!-- NAVIGATION MENU -->
+    <nav class="cosmic-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">🐉 Metanoia Unlimited</a>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li><a href="/pages/vision.html" class="nav-link active">Vision</a></li>
+                <li><a href="/pages/metaverse.html" class="nav-link">Metaverse</a></li>
+                <li><a href="/pages/leviathan.html" class="nav-link">Leviathan</a></li>
+                <li><a href="/portals/contractors/" class="nav-link">Portals</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <h1 class="page-title">🌌 The Vision of Metanoia Unlimited</h1>
+            <p class="page-subtitle">Transforming Business Through AI &amp; Divine Purpose</p>
+        </section>
+
+        <!-- VISION VIDEO SECTION -->
+        <section class="video-section">
+            <div class="video-container">
+                <video id="vision-video" width="100%" playsinline autoplay muted loop controls
+                    style="display: block; border-radius: 12px; border: 3px solid #00bcd4; box-shadow: 0 0 30px rgba(0, 188, 212, 0.4); max-height: 80vh; object-fit: contain;">
+                    <source src="../assets/blended_video_final.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div id="video-fallback" style="display:none; text-align:center; padding:60px 20px; background:rgba(0,188,212,0.08); border-radius:12px; border:2px solid rgba(0,188,212,0.3);">
+                    <p style="font-size:48px; margin-bottom:20px;">🌌</p>
+                    <p style="font-size:22px; color:#ffd700; font-weight:bold; margin-bottom:10px;">Vision Video Loading...</p>
+                    <p style="color:#00bcd4;">If the video doesn't appear, try refreshing or use a modern browser (Chrome, Edge, Firefox).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE VISION -->
+        <section class="description-section">
+            <div class="description-card">
+                <h2>✨ Our Vision</h2>
+                <p>Metanoia Unlimited was born from a single conviction: that the most powerful technology on earth should serve the highest purpose. We are building a new kind of company — one that fuses cutting-edge AI with divine intention to create wealth, opportunity, and transformation for every person we touch.</p>
+                <p>The word <strong style="color:#ffd700;">Metanoia</strong> means a fundamental change of mind — a spiritual awakening. That is what we deliver: not just software, but a shift in how business, intelligence, and community come together.</p>
+            </div>
+        </section>
+
+        <!-- PILLARS OF THE VISION -->
+        <section class="features-section" style="padding-left:0; padding-right:0;">
+            <h2>Pillars of the Vision</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🐉 Leviathan AI</h3>
+                    <p>A unified AI command hub that brings every major AI platform under one operator-controlled interface — the brain of the operation.</p>
+                    <a href="/pages/leviathan.html" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Explore Leviathan</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🎮 Metaverse Community</h3>
+                    <p>An exclusive membership ecosystem where early adopters, testers, and believers gain VIP access to our technology and future.</p>
+                    <a href="/pages/metaverse.html" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Join the Metaverse</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🔨 Contractor Portals</h3>
+                    <p>AI-powered lead generation connecting contractors and niche service providers with qualified customers in real time.</p>
+                    <a href="/portals/contractors/" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Contractor Portal</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE PATH FORWARD -->
+        <section class="description-section">
+            <div class="description-card">
+                <h2>🛤️ The Path Forward</h2>
+                <h3>Phase 1 — Foundation</h3>
+                <p>Launch Leviathan AI as the central hub. Establish the Metaverse membership community. Roll out contractor lead generation portals.</p>
+                <h3>Phase 2 — Scale</h3>
+                <p>Expand AI lead generation into niche services and spiritual workers. Deploy CRM+ for automated relationship management. Onboard testers and founding members.</p>
+                <h3>Phase 3 — Transformation</h3>
+                <p>Full AI-driven business automation across all verticals. IoT integration through Watson. Automated trading and wealth-building systems through PyGBT.</p>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE CLICK HERE SIGN -->
+        <section class="click-here-section">
+            <div class="click-here-sign" onclick="window.location.href='/pages/metaverse.html'">
+                <span class="click-text">👉 CLICK HERE TO ENTER METAVERSE 👈</span>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+            <a href="/pages/leviathan.html" class="btn btn-primary">Learn More About Leviathan</a>
+        </section>
+    </main>
+
+    <script>
+        // Video error fallback
+        (function() {
+            var video = document.getElementById('vision-video');
+            var fallback = document.getElementById('video-fallback');
+            if (video) {
+                video.addEventListener('error', function() {
+                    video.style.display = 'none';
+                    if (fallback) fallback.style.display = 'block';
+                });
+                // Also check source element errors
+                var source = video.querySelector('source');
+                if (source) {
+                    source.addEventListener('error', function() {
+                        video.style.display = 'none';
+                        if (fallback) fallback.style.display = 'block';
+                    });
+                }
+            }
+        })();
+    </script>
+
+    <!-- FOOTER -->
+    <footer class="cosmic-footer">
+        <p>&copy; 2026 Metanoia Unlimited LLC. All rights reserved.</p>
+        <p>Building the future with HaShem's guidance</p>
+    </footer>
+
+    <!-- COSMIC EFFECTS -->
+    <div id="cosmic-effects"></div>
+    
+    <script src="../js/cosmic-effects.js"></script>
+    <script src="../js/navigation.js"></script>
+</body>
+</html>
