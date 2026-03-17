@@ -14,7 +14,7 @@ export const siteConfig = {
         { label: 'Home', href: '/' },
         { label: 'Vision', href: '/vision' },
         { label: 'Metaverse', href: '/metaverse' },
-        { label: 'Leviathan', href: '/leviathan-of-hashem' },
+        { label: 'Leviathan', href: '/leviathan' },
         { label: 'Shop', href: '/shop' },
         { label: 'Contact', href: '/contact' },
     ],
