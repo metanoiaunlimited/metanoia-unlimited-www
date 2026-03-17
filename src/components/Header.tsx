@@ -23,15 +23,26 @@ export function Header() {
                 {/* Desktop nav */}
                 <nav className="hidden md:flex items-center gap-1">
                     {siteConfig.nav.map((item) => {
-                        const active = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
-                        return (
+                        const active = !item.external && (pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href)));
+                        const cls = `px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${active
+                            ? 'text-mu-amber bg-mu-amber/10 shadow-[0_0_12px_rgba(255,215,0,0.2)]'
+                            : 'text-white/70 hover:text-white hover:bg-white/5'
+                            }`;
+                        return item.external ? (
+                            <a
+                                key={item.href}
+                                href={item.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={cls}
+                            >
+                                {item.label}
+                            </a>
+                        ) : (
                             <Link
                                 key={item.href}
                                 href={item.href}
-                                className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${active
-                                    ? 'text-mu-amber bg-mu-amber/10 shadow-[0_0_12px_rgba(255,215,0,0.2)]'
-                                    : 'text-white/70 hover:text-white hover:bg-white/5'
-                                    }`}
+                                className={cls}
                             >
                                 {item.label}
                             </Link>
@@ -63,14 +74,25 @@ export function Header() {
                     >
                         <div className="flex flex-col px-4 py-3 gap-1">
                             {siteConfig.nav.map((item) => {
-                                const active = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
-                                return (
+                                const active = !item.external && (pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href)));
+                                const cls = `px-4 py-3 rounded-lg text-sm font-medium transition-colors ${active ? 'text-mu-amber bg-mu-amber/10' : 'text-white/70 hover:text-white hover:bg-white/5'}`;
+                                return item.external ? (
+                                    <a
+                                        key={item.href}
+                                        href={item.href}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        onClick={() => setOpen(false)}
+                                        className={cls}
+                                    >
+                                        {item.label}
+                                    </a>
+                                ) : (
                                     <Link
                                         key={item.href}
                                         href={item.href}
                                         onClick={() => setOpen(false)}
-                                        className={`px-4 py-3 rounded-lg text-sm font-medium transition-colors ${active ? 'text-mu-amber bg-mu-amber/10' : 'text-white/70 hover:text-white hover:bg-white/5'
-                                            }`}
+                                        className={cls}
                                     >
                                         {item.label}
                                     </Link>

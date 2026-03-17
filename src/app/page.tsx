@@ -108,7 +108,105 @@ export default function HomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ━━━ 4. THE FIRST 100 — DISCORD REWARDS ━━━ */}
+            {/* ━━━ 4. PROJECTS HUB — subdomain links ━━━ */}
+            <SectionWrapper id="projects">
+                <div className="text-center mb-10">
+                    <motion.h2
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="font-display text-3xl sm:text-4xl font-bold text-mu-amber mb-3 text-glow-gold"
+                    >
+                        🚀 Our Projects
+                    </motion.h2>
+                    <p className="text-white/60 max-w-xl mx-auto">
+                        Everything we&apos;re building — click any card to explore.
+                    </p>
+                </div>
+
+                <motion.div
+                    initial="hidden"
+                    whileInView="show"
+                    viewport={{ once: true }}
+                    variants={stagger}
+                    className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto"
+                >
+                    {siteConfig.projects.map((project) => (
+                        <motion.a
+                            key={project.name}
+                            variants={fadeUp}
+                            href={project.url}
+                            target={project.url.startsWith('http') ? '_blank' : undefined}
+                            rel={project.url.startsWith('http') ? 'noopener noreferrer' : undefined}
+                            className="glass rounded-2xl p-6 border border-mu-amber/20 hover:border-mu-amber/50 hover:glow-gold transition-all duration-300 group block"
+                        >
+                            <div className="flex items-start justify-between mb-3">
+                                <h3 className="font-display text-lg font-bold text-white group-hover:text-mu-amber transition-colors">
+                                    {project.name}
+                                </h3>
+                                <span className={`font-display text-[10px] font-bold tracking-wider px-2 py-1 rounded border border-current ${project.statusColor}`}>
+                                    {project.status}
+                                </span>
+                            </div>
+                            <p className="text-mu-cyan text-xs font-display tracking-wider uppercase mb-2">{project.tagline}</p>
+                            <p className="text-white/60 text-sm leading-relaxed mb-3">{project.description}</p>
+                            <span className="text-mu-amber text-xs font-display tracking-widest group-hover:translate-x-1 inline-block transition-transform">
+                                EXPLORE →
+                            </span>
+                        </motion.a>
+                    ))}
+                </motion.div>
+            </SectionWrapper>
+
+            {/* ━━━ 5. VIDEO GALLERY — paste YouTube IDs in config.ts ━━━ */}
+            <SectionWrapper id="videos">
+                <div className="text-center mb-10">
+                    <motion.h2
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        className="font-display text-3xl sm:text-4xl font-bold text-mu-amber mb-3 text-glow-gold"
+                    >
+                        🎬 Watch &amp; Learn
+                    </motion.h2>
+                    <p className="text-white/60 max-w-xl mx-auto">
+                        See the vision in action — demos, stories, and announcements.
+                    </p>
+                </div>
+
+                <div className="grid sm:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    {siteConfig.videos.map((video) => (
+                        <div key={video.title} className="glass rounded-2xl overflow-hidden border border-mu-purple/30">
+                            {video.placeholder ? (
+                                <div className="bg-mu-darker/80 aspect-video flex flex-col items-center justify-center gap-3 p-4">
+                                    <span className="text-4xl">▶️</span>
+                                    <p className="text-white/30 font-display text-xs tracking-wider text-center uppercase">
+                                        VIDEO COMING SOON
+                                    </p>
+                                    <p className="text-white/20 text-xs text-center">{video.title}</p>
+                                </div>
+                            ) : (
+                                <div className="aspect-video">
+                                    <iframe
+                                        width="100%"
+                                        height="100%"
+                                        src={`https://www.youtube.com/embed/${video.youtubeId}`}
+                                        title={video.title}
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowFullScreen
+                                        className="border-0"
+                                    />
+                                </div>
+                            )}
+                            <div className="p-3">
+                                <p className="text-white/70 text-sm font-display">{video.title}</p>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </SectionWrapper>
+
+            {/* ━━━ 6. THE FIRST 100 — DISCORD REWARDS ━━━ */}
             <SectionWrapper className="text-center">
                 <motion.div
                     initial="hidden"
@@ -152,7 +250,7 @@ export default function HomePage() {
                 </motion.div>
             </SectionWrapper>
 
-            {/* ━━━ 5. 10-YEAR TIKKUN O'LAM MISSION ━━━ */}
+            {/* ━━━ 7. 10-YEAR TIKKUN O'LAM MISSION ━━━ */}
             <SectionWrapper>
                 <div className="text-center mb-12">
                     <h2 className="font-display text-3xl sm:text-4xl font-bold text-mu-amber mb-3 text-glow-gold">
@@ -190,7 +288,7 @@ export default function HomePage() {
                 </motion.div>
             </SectionWrapper>
 
-            {/* ━━━ 6. SHOP THE MOVEMENT — SHOPIFY ━━━ */}
+            {/* ━━━ 8. SHOP THE MOVEMENT — SHOPIFY ━━━ */}
             <SectionWrapper id="shop">
                 <div className="text-center mb-12">
                     <h2 className="font-display text-3xl sm:text-4xl font-bold text-mu-amber mb-3 text-glow-gold">
