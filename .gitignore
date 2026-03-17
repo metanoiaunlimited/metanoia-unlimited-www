@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+npm-debug.log*
+
+# Next.js build output — Cloudflare Pages builds this, don't commit
+.next/
+out/
+
+# Cloudflare
+.wrangler/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# env
+.env
+.env.local
+.env*.local

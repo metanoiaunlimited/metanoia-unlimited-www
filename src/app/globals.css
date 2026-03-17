@@ -1,0 +1,168 @@
+/* ── Fonts (must be before @tailwind) ── */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --font-display: 'Orbitron', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+}
+
+/* ── Base ── */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background: #020410;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ── Cosmic Background Layer ── */
+.cosmic-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 50% 35% at 50% 45%, rgba(255, 230, 180, 0.06) 0%, transparent 50%),
+        radial-gradient(ellipse 160% 25% at 50% 42%, rgba(160, 130, 220, 0.22) 0%, transparent 60%),
+        radial-gradient(ellipse 140% 20% at 48% 40%, rgba(100, 80, 180, 0.18) 0%, transparent 55%),
+        radial-gradient(ellipse 100% 12% at 52% 43%, rgba(180, 150, 240, 0.14) 0%, transparent 50%),
+        radial-gradient(ellipse 35% 25% at 30% 35%, rgba(80, 50, 30, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 30% 20% at 70% 50%, rgba(60, 40, 25, 0.1) 0%, transparent 60%),
+        radial-gradient(ellipse 45% 35% at 15% 55%, rgba(20, 60, 160, 0.15) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 30% at 85% 35%, rgba(30, 50, 140, 0.12) 0%, transparent 65%),
+        radial-gradient(ellipse 30% 25% at 65% 60%, rgba(120, 40, 160, 0.1) 0%, transparent 60%),
+        radial-gradient(ellipse 25% 20% at 25% 70%, rgba(100, 50, 150, 0.08) 0%, transparent 55%),
+        linear-gradient(180deg, #020410 0%, #050816 8%, #080c20 20%, #0a0e27 35%, #0d1230 50%, #0a0e27 65%, #080c20 80%, #050816 92%, #020410 100%);
+}
+
+/* ── Star Field Layer ── */
+.star-field {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2.5px 2.5px at 20px 30px, #fff, transparent),
+        radial-gradient(2.5px 2.5px at 60px 70px, #fff, transparent),
+        radial-gradient(3px 3px at 90px 10px, #fff, transparent),
+        radial-gradient(2.5px 2.5px at 180px 40px, #fff, transparent),
+        radial-gradient(2px 2px at 140px 150px, #fff, transparent),
+        radial-gradient(2.5px 2.5px at 45px 175px, #fff, transparent),
+        radial-gradient(3px 3px at 165px 85px, #fff, transparent),
+        radial-gradient(2px 2px at 25px 110px, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 50px 50px, rgba(255, 255, 255, 0.95), transparent),
+        radial-gradient(1.5px 1.5px at 130px 80px, rgba(255, 255, 255, 0.9), transparent),
+        radial-gradient(1.5px 1.5px at 150px 120px, rgba(255, 255, 255, 0.92), transparent),
+        radial-gradient(1.5px 1.5px at 30px 140px, rgba(255, 255, 255, 0.88), transparent),
+        radial-gradient(1.5px 1.5px at 110px 170px, rgba(255, 255, 255, 0.9), transparent),
+        radial-gradient(1px 1px at 15px 95px, rgba(255, 255, 255, 0.7), transparent),
+        radial-gradient(1px 1px at 75px 125px, rgba(255, 255, 255, 0.55), transparent),
+        radial-gradient(1px 1px at 100px 55px, rgba(255, 255, 255, 0.6), transparent),
+        radial-gradient(1px 1px at 160px 10px, rgba(255, 255, 255, 0.55), transparent),
+        radial-gradient(2.5px 2.5px at 120px 45px, rgba(135, 180, 255, 0.95), transparent),
+        radial-gradient(2px 2px at 35px 110px, rgba(255, 180, 80, 0.85), transparent),
+        radial-gradient(2px 2px at 175px 170px, rgba(180, 160, 255, 0.8), transparent);
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    33% {
+        opacity: 0.82;
+    }
+
+    66% {
+        opacity: 0.91;
+    }
+}
+
+/* ── Glassmorphism Card ── */
+.glass {
+    background: rgba(10, 14, 39, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+.glass-cyan {
+    background: rgba(6, 182, 212, 0.05);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(6, 182, 212, 0.2);
+}
+
+/* ── Glow Effects ── */
+.glow-gold {
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.3), 0 0 60px rgba(255, 215, 0, 0.1);
+}
+
+.glow-cyan {
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.3), 0 0 60px rgba(6, 182, 212, 0.1);
+}
+
+.glow-purple {
+    box-shadow: 0 0 30px rgba(124, 58, 237, 0.3), 0 0 60px rgba(124, 58, 237, 0.1);
+}
+
+.text-glow-gold {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+.text-glow-cyan {
+    text-shadow: 0 0 20px rgba(6, 182, 212, 0.6);
+}
+
+/* ── Shimmer button gradient ── */
+.shimmer-bg {
+    background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.1) 50%, transparent 75%);
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(10, 14, 39, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffd700;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #06B6D4;
+}
+
+/* ── Selection ── */
+::selection {
+    background: rgba(109, 40, 217, 0.4);
+    color: #ffd700;
+}

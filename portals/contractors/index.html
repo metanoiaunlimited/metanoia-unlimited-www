@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,20 +15,20 @@
             text-align: center;
             border-bottom: 3px solid #ffd700;
         }
-        
+
         .portal-title {
             font-size: 56px;
             color: #ffd700;
             margin-bottom: 15px;
             text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
         }
-        
+
         .portal-subtitle {
             font-size: 24px;
             color: #00bcd4;
             margin-bottom: 30px;
         }
-        
+
         .lead-form {
             background: rgba(0, 188, 212, 0.05);
             border: 2px solid #00bcd4;
@@ -36,18 +37,18 @@
             max-width: 600px;
             margin: 60px auto;
         }
-        
+
         .form-group {
             margin-bottom: 20px;
         }
-        
+
         .form-group label {
             display: block;
             color: #ffd700;
             margin-bottom: 8px;
             font-weight: bold;
         }
-        
+
         .form-group input,
         .form-group select,
         .form-group textarea {
@@ -60,12 +61,12 @@
             font-family: inherit;
             font-size: 16px;
         }
-        
+
         .form-group textarea {
             resize: vertical;
             min-height: 100px;
         }
-        
+
         .form-group input:focus,
         .form-group select:focus,
         .form-group textarea:focus {
@@ -73,7 +74,7 @@
             border-color: #ffd700;
             box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
         }
-        
+
         .submit-btn {
             width: 100%;
             padding: 16px;
@@ -86,19 +87,19 @@
             cursor: pointer;
             transition: all 0.3s;
         }
-        
+
         .submit-btn:hover {
             box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
             transform: scale(1.02);
         }
-        
+
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
             margin: 60px 0;
         }
-        
+
         .service-card {
             background: rgba(0, 188, 212, 0.05);
             border: 2px solid rgba(0, 188, 212, 0.3);
@@ -107,29 +108,30 @@
             text-align: center;
             transition: all 0.3s;
         }
-        
+
         .service-card:hover {
             border-color: #ffd700;
             box-shadow: 0 0 30px rgba(0, 188, 212, 0.4);
             transform: translateY(-10px);
         }
-        
+
         .service-icon {
             font-size: 48px;
             margin-bottom: 15px;
         }
-        
+
         .service-card h3 {
             color: #00bcd4;
             margin-bottom: 10px;
         }
-        
+
         .service-card p {
             color: #ffffff;
             font-size: 14px;
         }
     </style>
 </head>
+
 <body>
     <!-- NAVIGATION -->
     <nav class="cosmic-nav">
@@ -154,7 +156,9 @@
     <main class="page-container">
         <!-- SERVICES OFFERED -->
         <section>
-            <h2 style="text-align: center; color: #ffd700; margin-bottom: 50px; text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);">Services We Connect You With</h2>
+            <h2
+                style="text-align: center; color: #ffd700; margin-bottom: 50px; text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);">
+                Services We Connect You With</h2>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">🔧</div>
@@ -192,28 +196,29 @@
         <!-- LEAD CAPTURE FORM -->
         <section>
             <form class="lead-form" onsubmit="handleContractorSubmit(event)">
-                <h2 style="color: #ffd700; text-align: center; margin-bottom: 30px;">Get Started - Receive Qualified Leads</h2>
-                
+                <h2 style="color: #ffd700; text-align: center; margin-bottom: 30px;">Get Started - Receive Qualified
+                    Leads</h2>
+
                 <div class="form-group">
                     <label for="name">Full Name *</label>
                     <input type="text" id="name" name="name" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="company">Company Name *</label>
                     <input type="text" id="company" name="company" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="email">Email Address *</label>
                     <input type="email" id="email" name="email" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="phone">Phone Number *</label>
                     <input type="tel" id="phone" name="phone" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="service">Primary Service *</label>
                     <select id="service" name="service" required>
@@ -227,29 +232,33 @@
                         <option value="other">Other</option>
                     </select>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="service_area">Service Area (City/Region) *</label>
-                    <input type="text" id="service_area" name="service_area" placeholder="e.g., Los Angeles, CA" required>
+                    <input type="text" id="service_area" name="service_area" placeholder="e.g., Los Angeles, CA"
+                        required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="experience">Years of Experience *</label>
                     <input type="number" id="experience" name="experience" min="0" max="70" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="message">Tell us about your business (optional)</label>
-                    <textarea id="message" name="message" placeholder="Specialties, certifications, unique value proposition..."></textarea>
+                    <textarea id="message" name="message"
+                        placeholder="Specialties, certifications, unique value proposition..."></textarea>
                 </div>
-                
+
                 <button type="submit" class="submit-btn">🚀 Get Qualified Leads Now</button>
             </form>
         </section>
 
         <!-- BENEFITS SECTION -->
         <section style="margin-top: 80px;">
-            <h2 style="text-align: center; color: #ffd700; margin-bottom: 50px; text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);">Why Choose Our Lead Generation?</h2>
+            <h2
+                style="text-align: center; color: #ffd700; margin-bottom: 50px; text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);">
+                Why Choose Our Lead Generation?</h2>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">✅</div>
@@ -293,13 +302,13 @@
 
     <!-- COSMIC EFFECTS -->
     <div id="cosmic-effects"></div>
-    
+
     <script src="../../js/cosmic-effects.js"></script>
     <script src="../../js/navigation.js"></script>
     <script>
         function handleContractorSubmit(event) {
             event.preventDefault();
-            
+
             const formData = {
                 type: 'contractor_lead',
                 name: document.getElementById('name').value,
@@ -312,19 +321,20 @@
                 message: document.getElementById('message').value,
                 timestamp: new Date().toISOString()
             };
-            
+
             // Send to Leviathan CRM+
             console.log('Contractor Lead Captured:', formData);
-            
+
             // Store in localStorage for now (will be connected to CRM+ API)
             const leads = JSON.parse(localStorage.getItem('contractor_leads') || '[]');
             leads.push(formData);
             localStorage.setItem('contractor_leads', JSON.stringify(leads));
-            
+
             // Show success message
             alert('✅ Thank you! Your lead has been submitted. We\'ll contact you shortly with qualified leads.');
             event.target.reset();
         }
     </script>
 </body>
+
 </html>

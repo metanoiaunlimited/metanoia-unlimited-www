@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="stylesheet" href="../css/navigation.css">
     <link rel="stylesheet" href="../css/pages.css">
 </head>
+
 <body>
     <!-- NAVIGATION MENU -->
     <nav class="cosmic-nav">
@@ -38,10 +40,13 @@
                     <source src="../assets/blended_video_final.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
-                <div id="video-fallback" style="display:none; text-align:center; padding:60px 20px; background:rgba(0,188,212,0.08); border-radius:12px; border:2px solid rgba(0,188,212,0.3);">
+                <div id="video-fallback"
+                    style="display:none; text-align:center; padding:60px 20px; background:rgba(0,188,212,0.08); border-radius:12px; border:2px solid rgba(0,188,212,0.3);">
                     <p style="font-size:48px; margin-bottom:20px;">🌌</p>
-                    <p style="font-size:22px; color:#ffd700; font-weight:bold; margin-bottom:10px;">Vision Video Loading...</p>
-                    <p style="color:#00bcd4;">If the video doesn't appear, try refreshing or use a modern browser (Chrome, Edge, Firefox).</p>
+                    <p style="font-size:22px; color:#ffd700; font-weight:bold; margin-bottom:10px;">Vision Video
+                        Loading...</p>
+                    <p style="color:#00bcd4;">If the video doesn't appear, try refreshing or use a modern browser
+                        (Chrome, Edge, Firefox).</p>
                 </div>
             </div>
         </section>
@@ -50,8 +55,13 @@
         <section class="description-section">
             <div class="description-card">
                 <h2>✨ Our Vision</h2>
-                <p>Metanoia Unlimited was born from a single conviction: that the most powerful technology on earth should serve the highest purpose. We are building a new kind of company — one that fuses cutting-edge AI with divine intention to create wealth, opportunity, and transformation for every person we touch.</p>
-                <p>The word <strong style="color:#ffd700;">Metanoia</strong> means a fundamental change of mind — a spiritual awakening. That is what we deliver: not just software, but a shift in how business, intelligence, and community come together.</p>
+                <p>Metanoia Unlimited was born from a single conviction: that the most powerful technology on earth
+                    should serve the highest purpose. We are building a new kind of company — one that fuses
+                    cutting-edge AI with divine intention to create wealth, opportunity, and transformation for every
+                    person we touch.</p>
+                <p>The word <strong style="color:#ffd700;">Metanoia</strong> means a fundamental change of mind — a
+                    spiritual awakening. That is what we deliver: not just software, but a shift in how business,
+                    intelligence, and community come together.</p>
             </div>
         </section>
 
@@ -61,18 +71,24 @@
             <div class="features-grid">
                 <div class="feature-card">
                     <h3>🐉 Leviathan AI</h3>
-                    <p>A unified AI command hub that brings every major AI platform under one operator-controlled interface — the brain of the operation.</p>
-                    <a href="/pages/leviathan.html" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Explore Leviathan</a>
+                    <p>A unified AI command hub that brings every major AI platform under one operator-controlled
+                        interface — the brain of the operation.</p>
+                    <a href="/pages/leviathan.html" class="btn btn-secondary"
+                        style="margin-top:15px; padding:10px 20px; font-size:14px;">Explore Leviathan</a>
                 </div>
                 <div class="feature-card">
                     <h3>🎮 Metaverse Community</h3>
-                    <p>An exclusive membership ecosystem where early adopters, testers, and believers gain VIP access to our technology and future.</p>
-                    <a href="/pages/metaverse.html" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Join the Metaverse</a>
+                    <p>An exclusive membership ecosystem where early adopters, testers, and believers gain VIP access to
+                        our technology and future.</p>
+                    <a href="/pages/metaverse.html" class="btn btn-secondary"
+                        style="margin-top:15px; padding:10px 20px; font-size:14px;">Join the Metaverse</a>
                 </div>
                 <div class="feature-card">
                     <h3>🔨 Contractor Portals</h3>
-                    <p>AI-powered lead generation connecting contractors and niche service providers with qualified customers in real time.</p>
-                    <a href="/portals/contractors/" class="btn btn-secondary" style="margin-top:15px; padding:10px 20px; font-size:14px;">Contractor Portal</a>
+                    <p>AI-powered lead generation connecting contractors and niche service providers with qualified
+                        customers in real time.</p>
+                    <a href="/portals/contractors/" class="btn btn-secondary"
+                        style="margin-top:15px; padding:10px 20px; font-size:14px;">Contractor Portal</a>
                 </div>
             </div>
         </section>
@@ -82,11 +98,14 @@
             <div class="description-card">
                 <h2>🛤️ The Path Forward</h2>
                 <h3>Phase 1 — Foundation</h3>
-                <p>Launch Leviathan AI as the central hub. Establish the Metaverse membership community. Roll out contractor lead generation portals.</p>
+                <p>Launch Leviathan AI as the central hub. Establish the Metaverse membership community. Roll out
+                    contractor lead generation portals.</p>
                 <h3>Phase 2 — Scale</h3>
-                <p>Expand AI lead generation into niche services and spiritual workers. Deploy CRM+ for automated relationship management. Onboard testers and founding members.</p>
+                <p>Expand AI lead generation into niche services and spiritual workers. Deploy CRM+ for automated
+                    relationship management. Onboard testers and founding members.</p>
                 <h3>Phase 3 — Transformation</h3>
-                <p>Full AI-driven business automation across all verticals. IoT integration through Watson. Automated trading and wealth-building systems through PyGBT.</p>
+                <p>Full AI-driven business automation across all verticals. IoT integration through Watson. Automated
+                    trading and wealth-building systems through PyGBT.</p>
             </div>
         </section>
 
@@ -105,18 +124,18 @@
 
     <script>
         // Video error fallback
-        (function() {
+        (function () {
             var video = document.getElementById('vision-video');
             var fallback = document.getElementById('video-fallback');
             if (video) {
-                video.addEventListener('error', function() {
+                video.addEventListener('error', function () {
                     video.style.display = 'none';
                     if (fallback) fallback.style.display = 'block';
                 });
                 // Also check source element errors
                 var source = video.querySelector('source');
                 if (source) {
-                    source.addEventListener('error', function() {
+                    source.addEventListener('error', function () {
                         video.style.display = 'none';
                         if (fallback) fallback.style.display = 'block';
                     });
@@ -133,8 +152,9 @@
 
     <!-- COSMIC EFFECTS -->
     <div id="cosmic-effects"></div>
-    
+
     <script src="../js/cosmic-effects.js"></script>
     <script src="../js/navigation.js"></script>
 </body>
+
 </html>

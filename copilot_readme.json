@@ -1,0 +1,995 @@
+{
+    "file": "copilot_readme.json",
+    "project": "Metanoia Unlimited LLC Website Build Prompt Pack",
+    "purpose": "This file is for GitHub Copilot / VS Code. Use it as the source prompt and implementation guide for building the Metanoia Unlimited LLC website with a cinematic homepage, Vision page, Metaverse page, Leviathan of HaShem page, Shopify inventory integration, Discord funnel, giveaway system messaging, and strong brand storytelling.",
+    "important_rules": [
+        "Keep the code modular, clean, production-ready, and easy to edit.",
+        "Do not remove existing working functionality unless absolutely necessary.",
+        "Preserve all original functions and integrate new layers around them.",
+        "Use responsive design for desktop and mobile.",
+        "Use strong visual storytelling, premium animations, and smooth scrolling.",
+        "Use a futuristic, elite, spiritual-tech visual aesthetic.",
+        "All external links must be configurable from one central config file.",
+        "All marketing numbers, staking claims, crypto performance claims, interoperability claims, and giveaway claims must be clearly marked as placeholders for owner review before public launch.",
+        "Build everything so it can later connect to Shopify, Discord, email capture, analytics, and member systems."
+    ],
+    "brand_identity": {
+        "company_name": "Metanoia Unlimited LLC",
+        "founder_title": "HaChazal",
+        "founder_subtitle": "The great sage sent from HaShem to find balance in the chaos",
+        "brand_tone": [
+            "visionary",
+            "mythic",
+            "futuristic",
+            "high-trust",
+            "revolutionary",
+            "community-driven",
+            "premium"
+        ],
+        "design_style": {
+            "theme": "dark cosmic luxury with neon spiritual-tech accents",
+            "primary_colors": [
+                "#0B0F1A",
+                "#111827",
+                "#6D28D9",
+                "#7C3AED",
+                "#06B6D4",
+                "#22C55E",
+                "#F59E0B"
+            ],
+            "accent_effects": [
+                "soft glow",
+                "glassmorphism",
+                "cosmic gradients",
+                "subtle parallax",
+                "animated particles",
+                "slow cinematic reveals"
+            ],
+            "font_style": "bold premium headline font paired with clean modern body font",
+            "ui_mood": "the feeling should be like entering a hidden command center for a movement that blends ecommerce, AI, restoration, spirituality, and future infrastructure"
+        }
+    },
+    "global_site_requirements": {
+        "pages": [
+            "Home",
+            "Vision",
+            "Metaverse",
+            "Leviathan of HaShem",
+            "Shop",
+            "Contact"
+        ],
+        "global_features": [
+            "sticky header",
+            "mobile menu",
+            "smooth scroll",
+            "animated hero sections",
+            "email capture / waitlist forms",
+            "social media footer",
+            "contact section",
+            "Discord join CTA",
+            "Shopify inventory section",
+            "video embeds",
+            "QR code embeds",
+            "config-driven content"
+        ],
+        "tech_preferences": [
+            "Next.js preferred",
+            "React acceptable",
+            "Tailwind CSS preferred",
+            "Framer Motion for animations",
+            "Shopify Storefront API or Buy Button integration",
+            "central config file for links, videos, QR assets, socials, email, and CTA destinations"
+        ]
+    },
+    "required_config_keys": {
+        "siteConfig": {
+            "brandName": "Metanoia Unlimited LLC",
+            "founderName": "HaChazal",
+            "tagline": "Find balance in the chaos",
+            "discordInviteUrl": "PASTE_DISCORD_LINK_HERE",
+            "visionPageUrl": "/vision",
+            "metaversePageUrl": "/metaverse",
+            "leviathanPageUrl": "/leviathan-of-hashem",
+            "shopPageUrl": "/shop",
+            "contactEmail": "PASTE_EMAIL_HERE",
+            "phoneNumber": "PASTE_PHONE_HERE",
+            "socialLinks": {
+                "instagram": "PASTE_URL_HERE",
+                "tiktok": "PASTE_URL_HERE",
+                "youtube": "PASTE_URL_HERE",
+                "x": "PASTE_URL_HERE",
+                "facebook": "PASTE_URL_HERE",
+                "discord": "PASTE_URL_HERE"
+            },
+            "assets": {
+                "homeHeroImage": "PASTE_IMAGE_PATH_HERE",
+                "visionVideo": "PASTE_VIDEO_URL_OR_PATH_HERE",
+                "visionQRCodeImage": "PASTE_QR_IMAGE_PATH_HERE",
+                "metaverseVideo": "PASTE_VIDEO_URL_OR_PATH_HERE",
+                "metaverseQRCodeImage": "PASTE_QR_IMAGE_PATH_HERE",
+                "leviathanHeroImage": "PASTE_IMAGE_PATH_HERE"
+            },
+            "shopify": {
+                "storeDomain": "PASTE_SHOPIFY_DOMAIN_HERE",
+                "storefrontAccessToken": "PASTE_TOKEN_HERE",
+                "collectionHandle": "all"
+            }
+        }
+    },
+    "home_page_prompt": {
+        "page_name": "Home",
+        "goal": "Create a breathtaking homepage that instantly captures attention, explains the movement, introduces HaChazal, showcases the mission, and funnels people into Discord, Vision, Metaverse, Leviathan, and the Shopify store.",
+        "hero_section": {
+            "requirements": [
+                "Large cinematic hero with a strong background image or motion background.",
+                "Overlay headline that feels epic, magnetic, and movement-driven.",
+                "Subheadline explaining that Metanoia Unlimited LLC is building a future of balance, innovation, community, commerce, restoration, and liberation from broken systems.",
+                "Strong CTA buttons.",
+                "A visible image or portrait area for HaChazal if available.",
+                "Animated reveal on page load."
+            ],
+            "headline": "Metanoia Unlimited LLC",
+            "subheadline": "A movement to restore balance in the chaos through commerce, community, advanced systems, future infrastructure, and a 10-year Tikkun O'lam mission.",
+            "cta_buttons": [
+                {
+                    "label": "Escape the Matrix?",
+                    "action": "Go to /vision"
+                },
+                {
+                    "label": "Join the First 100",
+                    "action": "Open Discord link or sign-up modal"
+                },
+                {
+                    "label": "Explore the Shop",
+                    "action": "Scroll to Shopify inventory section or go to /shop"
+                }
+            ]
+        },
+        "haChazal_intro_section": {
+            "title": "Meet HaChazal",
+            "content_direction": [
+                "Introduce HaChazal as a spiritual-technological visionary and founder.",
+                "Use elevated, compelling copy.",
+                "Frame him as a guide helping people find balance in chaos.",
+                "Do not make unverifiable religious claims sound like objective fact; present them as brand story and mission language."
+            ],
+            "sample_copy_style": "HaChazal stands at the intersection of wisdom, innovation, and transformation—building systems meant to restore power, possibility, and participation back to the people."
+        },
+        "discord_giveaway_section": {
+            "title": "The First 100",
+            "requirements": [
+                "Create a special section promoting the first 100 Discord members.",
+                "Explain that the first 100 people to join the Discord are eligible for free giveaways.",
+                "Mention a merit-based membership program.",
+                "Mention 12 months of Leviathan of HaShem subscriptions for free for qualifying early members.",
+                "Include disclaimer text that giveaway terms, eligibility, and fulfillment rules are subject to final published program rules."
+            ],
+            "visuals": [
+                "countdown or limited spots indicator",
+                "premium badge styling",
+                "animated reward cards"
+            ]
+        },
+        "tikkun_olam_section": {
+            "title": "The 10-Year Tikkun O'lam Mission",
+            "requirements": [
+                "Create a bold mission section with icon cards or animated panels.",
+                "Include vertical gardens.",
+                "Include carbon scraping towers that clean the atmosphere.",
+                "Include shifting wealth back into the people's hands.",
+                "Include future-ready economic and technological systems.",
+                "Present it as a long-term mission roadmap."
+            ],
+            "mission_points": [
+                "Build vertical gardens and regenerative systems.",
+                "Develop carbon scraping towers to help clean the atmosphere.",
+                "Create systems that shift opportunity and wealth back into the hands of the people.",
+                "Fuse ecommerce, AI, robotics, and community infrastructure into one growing ecosystem.",
+                "Build a future where innovation serves restoration instead of exploitation."
+            ]
+        },
+        "shopify_inventory_section": {
+            "title": "Shop the Movement",
+            "requirements": [
+                "Pull and display Shopify inventory dynamically.",
+                "Show product cards with image, title, price, CTA, and quick view or product page link.",
+                "Make the section elegant and easy to browse.",
+                "Support featured products and best sellers.",
+                "Link all product buttons to the correct Shopify product pages or local product routes."
+            ],
+            "copilot_task": "Build a reusable ShopifyInventoryGrid component connected by config. Include loading state, error state, and fallback mock data."
+        },
+        "footer_requirements": {
+            "must_include": [
+                "social media links",
+                "email",
+                "phone or contact info placeholder",
+                "company name",
+                "secondary CTA button that says Escape the Matrix?",
+                "link to Vision page",
+                "link to Metaverse page",
+                "link to Shop page",
+                "link to Leviathan page"
+            ]
+        }
+    },
+    "vision_page_prompt": {
+        "page_name": "Vision",
+        "goal": "Create a page that deepens curiosity, explains the invitation into the movement, promotes free prize giveaways, crypto giveaways, NFT airdrops, the Discord community, and the long-range vision.",
+        "requirements": [
+            "Feature a large embedded video near the top.",
+            "Place a QR code clearly on the page and visually near the video.",
+            "When users click the QR code or Discord CTA, route them to the Discord invite.",
+            "Include information about free prize giveaways, crypto giveaways, NFT airdrops, and exclusive community deals.",
+            "Frame the Discord as the place where people can have a voice in the project.",
+            "Add a clear CTA button labeled Shatter the Metaverse? that routes to /metaverse."
+        ],
+        "section_structure": [
+            "Hero banner",
+            "Vision video with QR code block",
+            "Why join the Discord",
+            "Giveaways and rewards section",
+            "Community voice section",
+            "CTA row with Shatter the Metaverse? button"
+        ],
+        "copy_direction": [
+            "Make it feel like people are being invited into a living movement, not just a website.",
+            "Use cinematic language but keep sections readable and conversion-focused.",
+            "Use trust-building microcopy under every major CTA."
+        ]
+    },
+    "metaverse_page_prompt": {
+        "page_name": "Metaverse",
+        "goal": "Create a page that feels like entering the next level of the community. It should explain monthly giveaways, community participation, and route people toward the Leviathan of HaShem page.",
+        "requirements": [
+            "Display a large button labeled Shatter the Metaverse?.",
+            "Place a video beside that button.",
+            "Embed a QR code in or near the video area if possible.",
+            "When users watch or click the video / QR zone, route them toward the Leviathan of HaShem page or Discord, based on click target.",
+            "Show current monthly giveaway section.",
+            "Show community participation benefits.",
+            "Use strong motion effects and premium card-based layout."
+        ],
+        "cta_logic": {
+            "button_primary": {
+                "label": "Shatter the Metaverse?",
+                "destination": "/leviathan-of-hashem"
+            },
+            "video_click_destination": "/leviathan-of-hashem",
+            "qr_click_destination": "PASTE_DISCORD_LINK_HERE"
+        }
+    },
+    "leviathan_page_prompt": {
+        "page_name": "Leviathan of HaShem",
+        "goal": "This page is the high-conviction future page. It should explain the project, collect signups, build anticipation, and introduce the ecosystem vision.",
+        "requirements": [
+            "Create a waitlist / sign-up form above the fold.",
+            "Explain what Leviathan of HaShem is in powerful but clear language.",
+            "Describe the future plans without making unverifiable guarantees.",
+            "Explain community activity can unlock long-term membership opportunities.",
+            "Include a dedicated section for Moshe Blockchain and Moshe crypto, but label all performance and yield claims as draft claims pending legal and technical review before public publication.",
+            "Mention ecommerce evolution into a vending-machine-like autonomous commerce system.",
+            "Mention the robotics layer and future automation stack.",
+            "Include developer invitation language for future open development."
+        ],
+        "leviathan_sections": [
+            {
+                "title": "Join the Waitlist",
+                "purpose": "Capture emails, names, Discord handle, and interest category"
+            },
+            {
+                "title": "What is Leviathan of HaShem?",
+                "purpose": "Explain the system as a layered ecosystem combining community, AI, commerce, automation, and future infrastructure"
+            },
+            {
+                "title": "Community Rewards and Membership Path",
+                "purpose": "Explain activity-based pathways toward future benefits and possible lifetime-style membership opportunities, subject to final program rules"
+            },
+            {
+                "title": "Moshe Blockchain and Moshe Crypto",
+                "purpose": "Present as a visionary draft section with clearly marked placeholders for technical and legal review"
+            },
+            {
+                "title": "Autonomous Commerce and the Vending Machine Vision",
+                "purpose": "Explain the ecommerce store roadmap toward automated product discovery, routing, and fulfillment"
+            },
+            {
+                "title": "The Robotics Layer",
+                "purpose": "Explain future physical automation, robotics, environmental systems, and real-world infrastructure integration"
+            },
+            {
+                "title": "For Builders and Developers",
+                "purpose": "Invite developers into the future ecosystem"
+            }
+        ],
+        "copy_safety_note": "Do not publish unverified performance, payroll, interoperability, yield, speed, or financial return statements as established fact. Render them as aspiration, roadmap, or owner-provided draft copy pending review."
+    },
+    "legal_and_trust_notes": {
+        "instructions_for_copilot": [
+            "Add a reusable disclaimer component for all crypto, token, staking, financial, NFT, airdrop, giveaway, and rewards-related sections.",
+            "Use language such as: 'This section reflects current project vision and draft public messaging. Final program details, technical specifications, eligibility rules, and legal terms are subject to change before official launch.'",
+            "Do not hardcode claims that could create legal or compliance issues without clear labels."
+        ]
+    },
+    "forms_and_data_capture": {
+        "requirements": [
+            "Build a reusable signup form component.",
+            "Fields: first name, email, Discord username, area of interest, optional phone, message.",
+            "Allow separate forms for waitlist and giveaway entry.",
+            "Store forms through a configurable provider: Formspree, ConvertKit, Mailchimp, Supabase, or custom API.",
+            "Add success and failure states.",
+            "Add anti-spam protection."
+        ]
+    },
+    "shopify_integration_prompt": {
+        "goal": "Make the website show all Shopify inventory where appropriate.",
+        "copilot_instruction": [
+            "Create a Shopify utility layer that fetches products from Shopify Storefront API.",
+            "Support product image, title, price, handle, availability, compare-at price, and tags.",
+            "Create components for Featured Products, Inventory Grid, and Product Highlight Carousel.",
+            "Gracefully fall back to mock JSON if API credentials are missing."
+        ]
+    },
+    "footer_prompt": {
+        "goal": "Create a premium footer with all business and community links.",
+        "must_include": [
+            "Metanoia Unlimited LLC",
+            "social icons",
+            "contact email",
+            "phone placeholder",
+            "Discord link",
+            "Shop link",
+            "Vision link",
+            "Metaverse link",
+            "Leviathan link",
+            "button labeled Escape the Matrix?"
+        ]
+    },
+    "implementation_prompt_for_copilot": {
+        "master_prompt": "Build a premium, cinematic, conversion-optimized multi-page website for Metanoia Unlimited LLC using Next.js, React, Tailwind CSS, and Framer Motion. The site must include Home, Vision, Metaverse, Leviathan of HaShem, Shop, and Contact pages. The homepage must have a powerful hero with image background, introduction to Metanoia Unlimited LLC, introduction to HaChazal as the founder and symbolic guide of the movement, a First 100 Discord giveaway section, a 10-year Tikkun O'lam mission section, dynamic Shopify inventory display, and a footer with social media, email, contact info, and a CTA button that says 'Escape the Matrix?' routing to the Vision page. The Vision page must include a video, QR code to Discord, giveaway info, crypto giveaway info, NFT airdrop messaging, exclusive deals, community voice messaging, and a button that says 'Shatter the Metaverse?' routing to the Metaverse page. The Metaverse page must have a premium community-focused layout with monthly giveaway details, a video beside the Shatter the Metaverse button, QR functionality, and routing toward the Leviathan of HaShem page. The Leviathan of HaShem page must include a waitlist form, project overview, membership path language, Moshe Blockchain and Moshe crypto sections clearly labeled as draft visionary copy pending legal and technical review, autonomous ecommerce vision, vending machine concept, robotics layer, and developer invitation. Use modular components, a central config file, reusable CTA, reusable disclaimers, responsive design, animated transitions, and Shopify integration support. Keep all risky claims marked as placeholders for owner review before public launch."
+    },
+    "component_list": [
+        "HeroSection",
+        "FounderIntroSection",
+        "DiscordRewardSection",
+        "MissionRoadmapSection",
+        "ShopifyInventoryGrid",
+        "VideoQRCodeSection",
+        "GiveawayCards",
+        "CommunityCTASection",
+        "WaitlistForm",
+        "LeviathanOverviewSection",
+        "BlockchainVisionSection",
+        "AutonomousCommerceSection",
+        "RoboticsLayerSection",
+        "DeveloperInviteSection",
+        "PremiumFooter",
+        "DisclaimerBlock",
+        "CTAButton"
+    ],
+    "folder_structure_suggestion": {
+        "app_or_pages": [
+            "/",
+            "/vision",
+            "/metaverse",
+            "/leviathan-of-hashem",
+            "/shop",
+            "/contact"
+        ],
+        "components": [
+            "components/HeroSection.tsx",
+            "components/FounderIntroSection.tsx",
+            "components/DiscordRewardSection.tsx",
+            "components/MissionRoadmapSection.tsx",
+            "components/ShopifyInventoryGrid.tsx",
+            "components/VideoQRCodeSection.tsx",
+            "components/WaitlistForm.tsx",
+            "components/PremiumFooter.tsx",
+            "components/DisclaimerBlock.tsx"
+        ],
+        "lib": [
+            "lib/shopify.ts",
+            "lib/config.ts"
+        ],
+        "data": [
+            "data/siteContent.ts"
+        ]
+    },
+    "final_instruction_to_copilot": "Generate the full implementation in phases if needed, but begin with the homepage and shared config system first. Make the first visible result stunning. Prioritize emotional impact, clarity, visual polish, conversion flow, and future extensibility."
+}
+Read the copilot_readme.json in this project root and build the website exactly from that spec. Start by creating the shared config system, then build the Home page, then the Vision page, then the Metaverse page, then the Leviathan of HaShem page, then the Shopify inventory integration and footer. Use clean production-ready Next.js + Tailwind + Framer Motion code. Keep all financial/crypto/giveaway claims labeled as draft review items where required.
+You are helping me build the production website for Metanoia Unlimited LLC.
+
+I want a premium, cinematic, futuristic, spiritual-tech site that feels elite, bold, visionary, and movement-driven.
+
+Tech stack:
+- Next.js
+- React
+- Tailwind CSS
+- Framer Motion
+- Cloudflare-compatible deployment
+- GitHub-friendly structure
+- Modular reusable components
+- Responsive for desktop and mobile
+
+Build this as a real multi-page site, not a mockup.
+
+SITE STRUCTURE:
+- Home page
+- Vision page
+- Metaverse page
+- Leviathan of HaShem page
+- Shop page
+- Contact page
+
+GLOBAL REQUIREMENTS:
+- Sticky header
+- Mobile navigation
+- Smooth scrolling
+- Cinematic hero sections
+- Premium animations
+- Reusable CTA buttons
+- Footer with social links, email, contact info
+- Central config file for links, videos, QR codes, social media, and contact info
+- Clean modular architecture
+- Production-ready code
+
+BRAND DIRECTION:
+Metanoia Unlimited LLC is a visionary movement combining ecommerce, community, spiritual symbolism, future technology, restoration, environmental healing, robotics, and advanced systems.
+
+HaChazal is the founder and central symbolic guide of the movement. Present him with strong mythic visionary language:
+“HaChazal, the great sage sent from HaShem to find balance in the chaos.”
+Treat this as brand/story copy, not as a verifiable factual claim.
+
+HOME PAGE REQUIREMENTS:
+- Large cinematic hero with background image area
+- Powerful headline introducing Metanoia Unlimited LLC
+- Intro text about the mission and movement
+- A section introducing HaChazal
+- A section promoting the first 100 people to join the Discord
+- Mention free giveaways for the first 100
+- Mention a merit-based membership program
+- Mention 12 months free subscription to Leviathan of HaShem for qualifying early members
+- Include clear disclaimer-ready structure for giveaway/program terms
+- Add a “10-Year Tikkun O’lam Mission” section
+- This mission should mention:
+  - vertical gardens
+  - carbon scraping towers that clean the atmosphere
+  - shifting wealth back into the people’s hands
+  - future systems built for restoration instead of exploitation
+- Show Shopify inventory on the homepage
+- Build the Shopify section as a reusable component
+- At the bottom include:
+  - social media links
+  - email
+  - contact info
+  - button labeled “Escape the Matrix?”
+- The “Escape the Matrix?” button must link to /vision
+
+VISION PAGE REQUIREMENTS:
+- Include a featured video section
+- Include QR code area linked to Discord
+- Explain free prize giveaways
+- Explain crypto giveaways
+- Explain NFT airdrops with exclusive deals
+- Explain the Discord as the place where community members can have a voice
+- Add a button labeled “Shatter the Metaverse?”
+- That button must link to /metaverse
+
+METAVERSE PAGE REQUIREMENTS:
+- This should feel like the next stage of the community
+- Include monthly giveaways section
+- Include community participation benefits
+- Include a button labeled “Shatter the Metaverse?”
+- Place a video beside that button
+- Include QR code support in the video area if possible
+- Clicking the main video CTA should route users to the Leviathan of HaShem page
+- QR code / Discord CTA should route users to Discord
+
+LEVIATHAN OF HASHEM PAGE REQUIREMENTS:
+- Waitlist signup form above the fold
+- Explain what Leviathan of HaShem is
+- Explain future plans and ecosystem vision
+- Mention community activity can unlock deeper membership opportunities
+- Include sections about:
+  - Moshe Blockchain
+  - Moshe crypto
+  - live-streaming payroll vision
+  - interoperability across blockchains
+  - developer openness
+  - ecommerce store evolving into a vending-machine-like autonomous commerce layer
+  - robotics layer
+- Any financial, crypto, staking, yield, speed, payroll, or interoperability claims must be built with disclaimer-ready components and clearly structured as owner-provided draft vision text for later review
+
+SHOP PAGE REQUIREMENTS:
+- Show Shopify inventory cleanly
+- Product grid
+- Product image, title, price, CTA
+- Reusable components
+
+CONTACT PAGE REQUIREMENTS:
+- Clean contact section
+- Social links
+- Email
+- Contact form
+- Brand-consistent styling
+
+IMPORTANT IMPLEMENTATION RULES:
+- Create a shared config file for all links and brand content
+- Create reusable components for Hero, CTA, Footer, Video/QR section, Waitlist Form, Shopify Inventory Grid, and Disclaimers
+- Keep the architecture clean and scalable
+- Do not generate placeholder junk or generic low-effort design
+- Make the first result visually impressive
+- Start by creating the folder structure, shared config, layout, header, footer, and homepage first
+Now implement the project foundation first.
+
+Do the following in order:
+1. Create the main folder structure
+2. Create a shared config file for all editable links/content
+3. Create the global layout
+4. Create the sticky header and mobile nav
+5. Create the premium footer
+6. Create reusable CTA button component
+7. Create reusable section wrapper component
+8. Create reusable disclaimer block component
+9. Create the homepage first
+
+Use clean production-ready code.
+Do not skip steps.
+Do not summarize.
+Actually generate the files and code.
+Now build the Home page exactly to spec.
+
+Home page sections in this order:
+1. Cinematic hero section
+2. Intro to Metanoia Unlimited LLC
+3. HaChazal founder/story section
+4. First 100 Discord reward section
+5. 10-Year Tikkun O’lam mission section
+6. Shopify inventory section
+7. Footer CTA and site footer
+
+HOME PAGE DETAILS:
+- Hero must feel emotionally powerful and premium
+- Include strong headline, supporting copy, and CTA buttons
+- One CTA should be “Escape the Matrix?” linking to /vision
+- One CTA should support joining the Discord / first 100 funnel
+- HaChazal section should feel mythic, bold, and inspirational
+- The First 100 section should visually feel exclusive and exciting
+- The Tikkun O’lam mission section should use strong icon cards or panels
+- The Shopify inventory section should be reusable and elegant
+- The page should feel like entering a hidden command center for a movement
+
+Use Framer Motion tastefully.
+Do not overcomplicate the animations.
+Make the page look polished and real.
+Now build the Vision page.
+
+Vision page sections in this order:
+1. Hero / intro banner
+2. Main video section
+3. QR code + Discord join block
+4. Free giveaway and rewards section
+5. Crypto giveaway and NFT airdrop section
+6. Community voice / join the movement section
+7. CTA row with button “Shatter the Metaverse?” linking to /metaverse
+
+REQUIREMENTS:
+- The video area should be prominent
+- The QR code block should be visually clear and clickable
+- The page should explain that Discord is where people can have a voice in the project
+- The giveaway copy should be exciting but cleanly structured
+- Use reusable components where appropriate
+- Maintain the same brand aesthetic as the homepage
+- KeNow build the Metaverse page.
+
+This page should feel like the next level after the Vision page.
+
+Metaverse page sections:
+1. Hero / next-level community intro
+2. Monthly giveaways section
+3. Community participation benefits section
+4. Main CTA block with “Shatter the Metaverse?” button
+5. Video section placed beside the CTA
+6. QR / Discord join support area
+7. Route users toward the Leviathan of HaShem page
+
+CTA LOGIC:
+- Main “Shatter the Metaverse?” button goes to /leviathan-of-hashem
+- Video CTA should also guide users toward /leviathan-of-hashem
+- QR/Discord CTA should open the Discord invite
+
+DESIGN DIRECTION:
+- Premium
+- Layered
+- Futuristic
+- Immersive
+- Clean but powerfulep it cinematic, premium, and conversion-focused
+Now build the Leviathan of HaShem page.
+
+This page must be the high-conviction future vision page.
+
+Page sections in order:
+1. Hero section
+2. Waitlist signup form above the fold
+3. What is Leviathan of HaShem?
+4. Membership / community progression section
+5. Moshe Blockchain section
+6. Moshe crypto section
+7. Autonomous ecommerce / vending machine vision section
+8. Robotics layer section
+9. Developer invitation section
+10. Footer
+
+REQUIREMENTS:
+- Build a strong reusable waitlist form
+- Make the page visually impressive and serious
+- Present the ecosystem as layered, ambitious, and future-oriented
+- Any staking, payroll, interoperability, speed, or financial language must be placed inside clear disclaimer-ready sections
+- Use reusable content blocks and reusable disclaimer blocks
+- This page should feel like the strategic core of the whole website
+Now implement Shopify integration support for the homepage and shop page.
+
+Requirements:
+- Create a reusable ShopifyInventoryGrid component
+- Create a Shopify utility file
+- Pull product data from Shopify if credentials are available
+- If credentials are missing, use mock fallback data
+- Show product image, title, price, availability, and CTA
+- Build loading state, empty state, and error state
+- Keep the UI premium and consistent with the site
+- Do not hardcode everything into a single file
+- Keep it modular and clean
+Now create a central editable config file and refactor all pages/components to use it.
+
+The config should include:
+- brand name
+- founder name
+- tagline
+- discord link
+- social links
+- contact email
+- contact phone
+- QR code asset paths
+- video URLs
+- Shopify store values
+- CTA destinations
+
+I want to be able to change major links and content from one place without hunting through the codebase.
+Refactor existing code to use the config cleanly.
+Now polish the full site visually.
+
+Do a design pass across all pages and improve:
+- spacing
+- typography hierarchy
+- card styling
+- hover states
+- button consistency
+- section transitions
+- animation timing
+- mobile responsiveness
+- premium feel
+
+Keep the design:
+- dark
+- cosmic
+- luxury
+- futuristic
+- bold
+- movement-driven
+
+Make the site feel like a premium startup movement, not a template.
+Do not break the existing structure.
+Refine what is already there.
+Now do a launch-readiness review of the site code.
+
+Tasks:
+- identify hardcoded placeholders
+- identify places where I need to insert real links
+- identify sections that need legal/compliance review before public launch
+- identify any broken imports or missing files
+- identify any responsiveness issues
+- identify any accessibility issues
+- identify any content that should be configurable instead of hardcoded
+
+Then fix everything that can be fixed directly in code.
+Leave clear TODO comments only where my real business info or links are required.
+Do not explain the plan. Do not summarize. Do not give me pseudo-code. Actually generate the files and production-ready code now, starting with the missing pieces first.
+Review the current codebase for anything you changed that broke imports, layout, routing, styling, or component structure. Fix the code directly and keep the site consistent with the Metanoia Unlimited LLC design system.
+Review this project for Cloudflare-compatible deployment issues. Fix routing, environment usage, and any build issues that could interfere with GitHub + Cloudflare deployment. Keep the code production-safe.
+Implement a Vision-page-only interactive "Fly Guardian" system using the provided fly image asset.
+
+CRITICAL RULES
+- This behavior must exist ONLY on the /vision page.
+- Do NOT apply this effect globally.
+- Do NOT break routing, layout, video embeds, or CTA functionality.
+- The video and the “Shatter the Metaverse” button must remain fully clickable.
+- The feature must be modular and production-safe.
+
+GOAL
+On the Vision page, a fly should buzz around the user’s mouse cursor.  
+The fly should feel alive and reactive.  
+The buzzing sound and movement become more aggressive as the user approaches the bottom of the page.
+
+The aggression becomes strongest near these two targets:
+1. the main video
+2. the “Shatter the Metaverse” button
+
+The user must still be able to click either element normally.
+
+ASSET
+Use the provided fly image as a transparent PNG sprite.
+
+Example path:
+assets/fly.png
+
+Audio placeholder:
+public/audio/fly-buzz.mp3
+
+If the file does not exist yet, still code the system so it works when the file is added.
+
+COMPONENT ARCHITECTURE
+
+Create:
+
+components/vision/FlyGuardian.tsx
+
+The component must:
+- track cursor position
+- track scroll depth
+- detect distance to guarded elements
+- animate fly movement
+- control buzzing sound intensity
+
+Mount this component ONLY inside the Vision page.
+
+VISION PAGE INTEGRATION
+
+On the Vision page:
+
+1. Add a ref to the video container
+2. Add a ref to the “Shatter the Metaverse” button
+3. Pass both refs into the FlyGuardian component
+
+Example:
+
+<FlyGuardian
+  videoRef={videoRef}
+  ctaRef={ctaRef}
+/>
+
+FLY MOVEMENT BEHAVIOR
+
+The fly should:
+- follow the cursor loosely
+- lag slightly behind the cursor
+- wobble slightly in random patterns
+- occasionally circle around the cursor
+- occasionally dart quickly
+
+Movement should feel organic, not robotic.
+
+Use:
+requestAnimationFrame OR Framer Motion.
+
+The fly should be rendered using fixed positioning above the UI.
+
+Example style:
+
+position: fixed
+pointer-events: none
+z-index: very high
+
+Do NOT block clicks.
+
+AGGRESSION SYSTEM
+
+Aggression should increase based on:
+
+1. Scroll depth
+2. Cursor proximity to guarded targets
+
+Compute:
+
+scrollProgress = scrollY / pageHeight
+
+distanceToVideo
+distanceToCTA
+
+Normalize these values.
+
+Aggression formula example:
+
+baseAggression = scrollProgress
+
+targetBoost = proximity to video or button
+
+finalAggression = clamp(baseAggression + targetBoost)
+
+Use aggression to influence:
+
+- fly speed
+- dart frequency
+- wobble intensity
+- buzzing volume
+
+TOP OF PAGE
+
+Fly is calm:
+- slow drift
+- quiet buzzing
+
+MID PAGE
+
+Fly becomes more attentive:
+- tracks cursor tighter
+- buzzing slightly louder
+
+BOTTOM OF PAGE
+
+Fly becomes aggressive:
+- faster movement
+- more darting
+- louder buzzing
+
+NEAR VIDEO OR CTA
+
+Maximum aggression:
+- rapid orbiting
+- loud buzzing
+- tight tracking
+
+The behavior should feel like the fly is guarding those elements.
+
+AUDIO SYSTEM
+
+Use a single looping audio file.
+
+Example:
+
+const buzz = new Audio("/audio/fly-buzz.mp3")
+
+Rules:
+
+- preload the sound
+- do not autoplay before user interaction
+- start audio after first mouse move
+- loop continuously
+- adjust volume dynamically based on aggression
+
+Example volume logic:
+
+volume = clamp(finalAggression)
+
+Optional:
+slightly adjust playbackRate for tension.
+
+Do NOT create multiple audio instances.
+
+Clean up audio on unmount.
+
+EVENT SYSTEM
+
+Listen for:
+
+mousemove
+scroll
+
+Store:
+
+cursorX
+cursorY
+scrollProgress
+
+Use requestAnimationFrame to animate the fly.
+
+Cleanup all listeners when component unmounts.
+
+PERFORMANCE
+
+- Do not run heavy loops
+- Use a single animation frame loop
+- Avoid re-rendering React unnecessarily
+- Store animation state in refs when possible
+
+MOBILE BEHAVIOR
+
+Mobile should degrade gracefully.
+
+Options:
+
+- reduce movement complexity
+- reduce audio intensity
+- optionally disable fly if device performance is poor
+
+ACCESSIBILITY
+
+Respect prefers-reduced-motion.
+
+If reduced motion is enabled:
+- reduce animation drastically
+- keep the fly mostly stationary
+- keep buzzing quieter
+
+POINTER EVENTS
+
+The fly must not block interactions.
+
+Use:
+
+pointer-events: none
+
+Z INDEX
+
+Ensure the fly is visible above page elements but not blocking clicks.
+
+CONFIGURATION
+
+Add config support for:
+
+flyImagePath
+flyAudioPath
+enableFlyGuardian
+
+Example:
+
+config/visionConfig.ts
+
+export const visionConfig = {
+  flyImage: "/assets/fly.png",
+  flyAudio: "/audio/fly-buzz.mp3",
+  enabled: true
+}
+
+CODE STRUCTURE
+
+components/
+  vision/
+    FlyGuardian.tsx
+
+config/
+  visionConfig.ts
+
+pages/
+  vision.tsx
+
+DELIVERABLES
+
+Generate:
+
+1. FlyGuardian component
+2. Vision page integration code
+3. config file
+4. animation loop
+5. audio logic
+6. event handling
+7. cleanup logic
+
+TEST REQUIREMENTS
+
+Ensure:
+
+- video is clickable
+- “Shatter the Metaverse” button is clickable
+- fly appears only on Vision page
+- audio does not stack
+- no memory leaks
+- animations are smooth
+
+DESIGN INTENT
+
+The fly should feel:
+
+- symbolic
+- eerie
+- watchful
+- increasingly aggressive
+- cinematic
+
+It should feel like the Vision page is alive and guarding the next step of the journey.
+
+FINAL INSTRUCTION
+
+Do not summarize the plan.  
+Do not give pseudo-code.  
+Generate the full implementation files and code.

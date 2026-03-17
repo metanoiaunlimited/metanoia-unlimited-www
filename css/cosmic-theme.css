@@ -16,15 +16,36 @@
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
   overflow-x: hidden;
 }
 
-/* COSMIC BACKGROUND - MILKY WAY GRADIENT */
+/* COSMIC BACKGROUND - REAL MILKY WAY GALAXY */
 body {
-  background: linear-gradient(135deg, #0a0e27 0%, #1a0033 25%, #0d1b3d 50%, #1a0033 75%, #0a0e27 100%) !important;
+  background:
+    /* Milky Way galactic core — intense bright center */
+    radial-gradient(ellipse 50% 35% at 50% 45%, rgba(255, 230, 180, 0.08) 0%, transparent 50%),
+    /* Galactic band — wide luminous streak */
+    radial-gradient(ellipse 160% 25% at 50% 42%, rgba(160, 130, 220, 0.3) 0%, transparent 60%),
+    radial-gradient(ellipse 140% 20% at 48% 40%, rgba(100, 80, 180, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse 100% 12% at 52% 43%, rgba(180, 150, 240, 0.2) 0%, transparent 50%),
+    /* Interstellar dust clouds — brown/amber tones like real Milky Way */
+    radial-gradient(ellipse 35% 25% at 30% 35%, rgba(80, 50, 30, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 30% 20% at 70% 50%, rgba(60, 40, 25, 0.12) 0%, transparent 60%),
+    /* Blue nebula regions */
+    radial-gradient(ellipse 45% 35% at 15% 55%, rgba(20, 60, 160, 0.18) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 30% at 85% 35%, rgba(30, 50, 140, 0.15) 0%, transparent 65%),
+    /* Purple emission nebulae */
+    radial-gradient(ellipse 30% 25% at 65% 60%, rgba(120, 40, 160, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 25% 20% at 25% 70%, rgba(100, 50, 150, 0.1) 0%, transparent 55%),
+    /* Warm rose/magenta star-forming regions */
+    radial-gradient(ellipse 20% 15% at 40% 38%, rgba(200, 60, 100, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 15% 10% at 60% 44%, rgba(220, 80, 120, 0.07) 0%, transparent 45%),
+    /* Deep space base — very dark with slight blue */
+    linear-gradient(180deg, #020410 0%, #050816 8%, #080c20 20%, #0a0e27 35%, #0d1230 50%, #0a0e27 65%, #080c20 80%, #050816 92%, #020410 100%) !important;
   background-attachment: fixed !important;
   position: relative;
   font-family: 'Arial', sans-serif;
@@ -32,7 +53,7 @@ body {
   line-height: 1.6;
 }
 
-/* TWINKLING STARS EFFECT */
+/* STAR LAYER 1 - Dense realistic star field */
 body::before {
   content: '';
   position: fixed;
@@ -40,25 +61,64 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: 
-    radial-gradient(2px 2px at 20px 30px, white, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 60px 70px, white, rgba(0,0,0,0)),
-    radial-gradient(1px 1px at 50px 50px, white, rgba(0,0,0,0)),
-    radial-gradient(1px 1px at 130px 80px, white, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 90px 10px, white, rgba(0,0,0,0)),
-    radial-gradient(1px 1px at 150px 120px, white, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 180px 40px, white, rgba(0,0,0,0));
+  background-image:
+    /* Bright stars with diffraction glow */
+    radial-gradient(2.5px 2.5px at 20px 30px, #ffffff, transparent),
+    radial-gradient(2.5px 2.5px at 60px 70px, #ffffff, transparent),
+    radial-gradient(3px 3px at 90px 10px, #ffffff, transparent),
+    radial-gradient(2.5px 2.5px at 180px 40px, #ffffff, transparent),
+    radial-gradient(2px 2px at 140px 150px, #ffffff, transparent),
+    radial-gradient(2.5px 2.5px at 45px 175px, #ffffff, transparent),
+    radial-gradient(3px 3px at 165px 85px, #ffffff, transparent),
+    radial-gradient(2px 2px at 25px 110px, #ffffff, transparent),
+    /* Medium brightness stars */
+    radial-gradient(1.5px 1.5px at 50px 50px, rgba(255, 255, 255, 0.95), transparent),
+    radial-gradient(1.5px 1.5px at 130px 80px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1.5px 1.5px at 150px 120px, rgba(255, 255, 255, 0.92), transparent),
+    radial-gradient(1.5px 1.5px at 30px 140px, rgba(255, 255, 255, 0.88), transparent),
+    radial-gradient(1.5px 1.5px at 110px 170px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1.5px 1.5px at 170px 95px, rgba(255, 255, 255, 0.85), transparent),
+    radial-gradient(1.5px 1.5px at 75px 15px, rgba(255, 255, 255, 0.88), transparent),
+    radial-gradient(1.5px 1.5px at 195px 55px, rgba(255, 255, 255, 0.9), transparent),
+    /* Faint stars (galactic dust thinning) */
+    radial-gradient(1px 1px at 15px 95px, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 75px 125px, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 100px 55px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 160px 10px, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 5px 60px, rgba(255, 255, 255, 0.65), transparent),
+    radial-gradient(1px 1px at 85px 185px, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 195px 135px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 40px 5px, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 120px 100px, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 55px 160px, rgba(255, 255, 255, 0.45), transparent),
+    /* Colored stars — blue giants, red giants, gold */
+    radial-gradient(2.5px 2.5px at 120px 45px, rgba(135, 180, 255, 0.95), transparent),
+    radial-gradient(2px 2px at 35px 110px, rgba(255, 180, 80, 0.85), transparent),
+    radial-gradient(2px 2px at 175px 170px, rgba(180, 160, 255, 0.8), transparent),
+    radial-gradient(2px 2px at 10px 180px, rgba(255, 140, 140, 0.7), transparent),
+    radial-gradient(2.5px 2.5px at 155px 25px, rgba(200, 220, 255, 0.9), transparent);
   background-repeat: repeat;
   background-size: 200px 200px;
-  animation: twinkle 5s infinite;
+  animation: twinkle 3s ease-in-out infinite;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.8;
+  opacity: 1;
 }
 
 @keyframes twinkle {
-  0%, 100% { opacity: 0.8; }
-  50% { opacity: 0.4; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  33% {
+    opacity: 0.85;
+  }
+
+  66% {
+    opacity: 0.92;
+  }
 }
 
 /* HEBREW BACKGROUND TEXT */
@@ -83,7 +143,9 @@ body::after {
 }
 
 /* MAIN CONTENT WRAPPER */
-main, section, .container {
+main,
+section,
+.container {
   position: relative;
   z-index: 2;
 }
@@ -119,8 +181,15 @@ main, section, .container {
 }
 
 @keyframes glow {
-  0%, 100% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.8); }
-  50% { text-shadow: 0 0 40px rgba(255, 215, 0, 1); }
+
+  0%,
+  100% {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+  }
+
+  50% {
+    text-shadow: 0 0 40px rgba(255, 215, 0, 1);
+  }
 }
 
 /* BUTTONS */
@@ -225,19 +294,19 @@ main, section, .container {
   .hero-title {
     font-size: 36px;
   }
-  
+
   .hero-subtitle {
     font-size: 18px;
   }
-  
+
   .features-section {
     padding: 40px 20px;
   }
-  
+
   .features-section h2 {
     font-size: 32px;
   }
-  
+
   .btn {
     padding: 12px 30px;
     font-size: 16px;
